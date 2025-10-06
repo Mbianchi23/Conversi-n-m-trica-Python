@@ -1,0 +1,35 @@
+-------------------------
+Problematica:
+La compañia Estadunidense American MegaDesing está realizando un nuevo modelo de muebles,
+basados en los planos del famoso diseñador italiano Martín vaccoto  
+pero muchas piezas no han encajado  debido a que los planos estan
+cms y las maquinarias American en pulgadas.
+
+-------------------------
+
+
+-------------------------
+Algoritmo:
+
+Paso 1: Solicitar al usuario las medidas de las piezas del mueble en cms.
+Paso 2: Convertir las medidas de centimetros a pulgadas.
+Paso 3: Mostrar las medidas convertidas al usuario
+-------------------------
+
+-------------------------
+Pseudocodigo:
+
+Inicio
+
+    # Paso 1: Solicitar al usuario las medidas de las piezas del mueble en cms.
+    Mostrar mensaje "Por Favor,ingresar las medidas de la pieza  (en cms):"
+
+    #Paso 2: Convertir las medidas de centimetros a pulgadas.
+    convertir_medidas_en_pulgada =  medidas_en_centimetros / 2.54
+
+    #Paso 3: Mostrar las medidas convertidas al usuario.
+    Mostrar mensaje " Las medidas de la pieza ingresada son: ",medidas_en_pulgadas
+
+
+
+
